@@ -3,287 +3,453 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lunmina — Création de sites web sur-mesure | Sites professionnels en 72h</title>
-  <meta name="description" content="Lunmina crée des sites web professionnels en 72h, à prix accessible. Pour PME, artisans, restaurateurs et commerçants locaux. Devis gratuit." />
-  <meta name="keywords" content="création site web, agence web, site vitrine, e-commerce, PME, artisan, restaurateur" />
+  <title>Lunmina | Sites web sur-mesure livrés en 72h</title>
+  <meta name="description" content="Lunmina crée des sites web professionnels en 72h, à prix accessible. Pour PME, artisans, restaurateurs et commerçants. Devis gratuit sous 24h." />
   <meta name="author" content="Lunmina" />
+  <meta name="theme-color" content="#07050f" />
 
-  <!-- Open Graph / SEO -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Lunmina — Votre présence en ligne, sublimée" />
-  <meta property="og:description" content="Sites web professionnels créés en 72h, à prix accessible. Pour les PME, artisans et commerçants locaux." />
+  <meta property="og:title" content="Lunmina | Votre site, en pleine lumière" />
+  <meta property="og:description" content="Sites web professionnels livrés en 72h, dès 349€. Pour les PME, artisans et commerçants." />
   <meta property="og:image" content="og-image.svg" />
-  <meta property="og:url" content="https://lunmina.fr" />
   <meta name="twitter:card" content="summary_large_image" />
 
-  <!-- Google Fonts -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2307050f'/%3E%3Ccircle cx='32' cy='32' r='18' fill='%23E9C46A'/%3E%3Ccircle cx='40' cy='26' r='16' fill='%2307050f'/%3E%3C/svg%3E" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="style.css" />
+  <script>document.documentElement.classList.add("js");</script>
+  <script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js" } }</script>
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js" crossorigin />
 </head>
 <body>
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="spotlight" id="spotlight" aria-hidden="true"></div>
 
   <!-- ============ NAVIGATION ============ -->
   <header class="nav" id="nav">
     <div class="nav__inner">
-      <a href="#hero" class="logo" aria-label="Lunmina — accueil">
-        <span class="logo__mark" aria-hidden="true"></span>
+      <a href="#top" class="logo" aria-label="Lunmina, retour en haut">
+        <span class="logo__moon" aria-hidden="true"></span>
         <span class="logo__text">Lunmina</span>
       </a>
 
       <nav class="nav__links" id="navLinks" aria-label="Navigation principale">
-        <a href="#solution">Pourquoi un site</a>
-        <a href="#services">Offres</a>
-        <a href="#portfolio">Réalisations</a>
-        <a href="#avantages">Pourquoi nous</a>
+        <a href="#avant-apres">Avant / Après</a>
+        <a href="#realisations">Réalisations</a>
+        <a href="#offres">Offres</a>
+        <a href="#methode">Méthode</a>
         <a href="#faq">FAQ</a>
+        <a href="#contact" class="nav__mobile-cta">Devis gratuit</a>
       </nav>
 
-      <a href="#contact" class="btn btn--gold nav__cta">Devis gratuit</a>
+      <a href="#contact" class="btn btn--gold btn--sm nav__cta magnetic"><span>Devis gratuit</span></a>
 
-      <button class="nav__burger" id="navBurger" aria-label="Ouvrir le menu" aria-expanded="false">
-        <span></span><span></span><span></span>
+      <button class="nav__burger" id="navBurger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span>
       </button>
     </div>
   </header>
 
-  <main>
+  <main id="top">
     <!-- ============ HERO ============ -->
     <section class="hero" id="hero">
-      <div class="hero__glow hero__glow--1" aria-hidden="true"></div>
-      <div class="hero__glow hero__glow--2" aria-hidden="true"></div>
-      <svg class="hero__lines" viewBox="0 0 1440 600" preserveAspectRatio="none" aria-hidden="true">
-        <defs>
-          <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0%" stop-color="#4A1D96" stop-opacity="0" />
-            <stop offset="45%" stop-color="#7c3aed" stop-opacity="0.7" />
-            <stop offset="100%" stop-color="#D4AF37" stop-opacity="0.9" />
-          </linearGradient>
-        </defs>
-        <path d="M-50,420 C300,300 520,520 760,360 C980,210 1200,360 1500,220" />
-        <path d="M-50,470 C320,360 540,560 780,400 C1000,255 1220,400 1500,270" />
-        <path d="M-50,520 C340,420 560,600 800,440 C1020,300 1240,440 1500,320" />
-        <path d="M-50,370 C280,250 500,470 740,320 C960,180 1180,320 1500,180" />
-      </svg>
+      <canvas class="hero__stars" id="stars" aria-hidden="true"></canvas>
+      <div class="hero__aurora" aria-hidden="true"></div>
 
-      <div class="container hero__content reveal">
-        <span class="pill">✦ Création de sites web sur-mesure</span>
-        <h1 class="hero__title">Votre présence en ligne,<br /><em>enfin sublimée</em></h1>
-        <p class="hero__subtitle">Sites web professionnels créés en <strong>72h</strong>, à prix accessible. Pensés pour les PME, artisans, restaurateurs et commerçants qui veulent enfin exister en ligne.</p>
-        <div class="hero__actions">
-          <a href="#contact" class="btn btn--gold btn--lg">Demander un devis gratuit</a>
-          <a href="#services" class="btn btn--ghost btn--lg">Voir les offres</a>
+      <div class="moon" id="moon" aria-hidden="true">
+        <div class="moon__halo"></div>
+        <img class="moon__fallback" data-src="assets/moon/moon-fallback.png" alt="" width="800" height="800" />
+        <noscript><img class="moon__fallback moon__fallback--static" src="assets/moon/moon-fallback.png" alt="" width="800" height="800" /></noscript>
+        <canvas class="moon__canvas" id="moonCanvas"></canvas>
+        <div class="moon__orbit"><span></span></div>
+      </div>
+
+      <div class="container hero__content">
+        <p class="eyebrow hero__eyebrow" data-hero="0">
+          <span class="eyebrow__dot"></span> Studio web · Sites livrés en 72h
+        </p>
+        <h1 class="hero__title">
+          <span class="line"><span data-hero="1">Votre site,</span></span>
+          <span class="line"><span data-hero="2"><em>en pleine lumière.</em></span></span>
+        </h1>
+        <p class="hero__subtitle" data-hero="3">
+          Des sites élégants, rapides et <mark class="hl">pensés pour vendre</mark>. Pour les restaurants, artisans, commerçants et PME qui méritent mieux qu'une page oubliée.
+        </p>
+        <div class="hero__actions" data-hero="4">
+          <a href="#contact" class="btn btn--gold btn--lg magnetic"><span>Demander mon devis gratuit</span><i class="btn__arrow" aria-hidden="true">→</i></a>
+          <a href="#avant-apres" class="btn btn--ghost btn--lg"><span>Voir la différence</span></a>
         </div>
-        <ul class="hero__trust">
-          <li><strong>72h</strong> de livraison</li>
-          <li><strong>349€</strong> à partir de</li>
-          <li><strong>100%</strong> satisfait ou ajusté</li>
+
+        <ul class="hero__stats" data-hero="5">
+          <li><strong><span class="count" data-count>72</span>h</strong><span>pour une première version</span></li>
+          <li><strong><span class="count" data-count>349</span>€</strong><span>à partir de, sans surprise</span></li>
+          <li><strong><span class="count" data-count>24</span>h</strong><span>pour recevoir votre devis</span></li>
         </ul>
       </div>
+
+      <a href="#metiers" class="hero__scroll" aria-label="Défiler vers le bas">
+        <span></span>
+      </a>
     </section>
 
-    <!-- ============ PROBLÈME / SOLUTION ============ -->
-    <section class="section solution" id="solution">
-      <div class="container">
-        <div class="section__head reveal">
-          <span class="pill pill--violet">Le constat</span>
-          <h2 class="section__title">Aujourd'hui, ne pas avoir de site,<br /><em>c'est être invisible</em></h2>
-          <p class="section__lead">8 clients sur 10 cherchent en ligne avant de pousser une porte. Sans site — ou avec un site vieillissant — vous laissez vos concurrents capter cette clientèle.</p>
+    <!-- ============ MARQUEE MÉTIERS ============ -->
+    <section class="marquee" id="metiers" aria-label="Pour qui nous créons">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span>Restaurants</span><i>✦</i><span>Artisans</span><i>✦</i><span>Garages</span><i>✦</i><span>Salons de coiffure</span><i>✦</i><span>Boutiques</span><i>✦</i><span>Car wash</span><i>✦</i><span>Boulangeries</span><i>✦</i><span>Coachs</span><i>✦</i><span>Location de véhicules</span><i>✦</i><span>Instituts de beauté</span><i>✦</i>
         </div>
-
-        <div class="split reveal">
-          <div class="split__col split__col--problem">
-            <h3 class="split__title">Sans site, ou avec un vieux site</h3>
-            <ul class="checklist checklist--cross">
-              <li>Vous restez introuvable sur Google et Maps</li>
-              <li>Vos clients doutent de votre sérieux</li>
-              <li>Vous dépendez à 100% du bouche-à-oreille</li>
-              <li>Refaire un site coûte cher et prend des semaines</li>
-            </ul>
-          </div>
-          <div class="split__col split__col--solution">
-            <h3 class="split__title">Avec Lunmina</h3>
-            <ul class="checklist checklist--check">
-              <li>Un site élégant en ligne en 72h chrono</li>
-              <li>Des textes et visuels soignés, prêts à l'emploi</li>
-              <li>Un référencement local soigné dès le départ</li>
-              <li>Un budget clair, sans surprise, dès 349€</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="solution__note reveal">
-          <p>Un vrai savoir-faire de designers et une méthode rodée : nous produisons vite et bien, pour vous offrir un résultat haut de gamme à un prix qui reste accessible.</p>
+        <div class="marquee__group" aria-hidden="true">
+          <span>Restaurants</span><i>✦</i><span>Artisans</span><i>✦</i><span>Garages</span><i>✦</i><span>Salons de coiffure</span><i>✦</i><span>Boutiques</span><i>✦</i><span>Car wash</span><i>✦</i><span>Boulangeries</span><i>✦</i><span>Coachs</span><i>✦</i><span>Location de véhicules</span><i>✦</i><span>Instituts de beauté</span><i>✦</i>
         </div>
       </div>
     </section>
 
-    <!-- ============ SERVICES / OFFRES ============ -->
-    <section class="section services" id="services">
-      <div class="services__glow" aria-hidden="true"></div>
+    <!-- ============ CONSTAT ============ -->
+    <section class="section statement">
       <div class="container">
-        <div class="section__head reveal">
-          <span class="pill">Nos offres</span>
-          <h2 class="section__title section__title--light">Des formules claires,<br /><em>des prix transparents</em></h2>
-          <p class="section__lead section__lead--light">Pas de devis à rallonge ni de coûts cachés. Vous choisissez, on s'occupe de tout.</p>
-        </div>
-
-        <div class="pricing reveal">
-          <article class="price-card">
-            <header class="price-card__head">
-              <h3 class="price-card__name">Essentiel</h3>
-              <p class="price-card__desc">Idéal pour démarrer simplement</p>
-            </header>
-            <p class="price-card__price"><span class="price-card__from">à partir de</span><span class="price-card__amount">349€</span></p>
-            <ul class="price-card__features">
-              <li>Site 1 page, élégant et complet</li>
-              <li>Menu / présentation de vos offres</li>
-              <li>Bouton contact &amp; itinéraire</li>
-              <li>Localisation Google Maps</li>
-              <li>Livré en 72h</li>
-            </ul>
-            <a href="#contact" class="btn btn--violet price-card__cta">Choisir cette offre</a>
-          </article>
-
-          <article class="price-card price-card--featured">
-            <span class="price-card__badge">Le plus choisi</span>
-            <header class="price-card__head">
-              <h3 class="price-card__name">Pro</h3>
-              <p class="price-card__desc">Pour tout présenter en grand</p>
-            </header>
-            <p class="price-card__price"><span class="price-card__from">à partir de</span><span class="price-card__amount">499€</span></p>
-            <ul class="price-card__features">
-              <li>Site de 3 à 5 pages</li>
-              <li>Galerie photos</li>
-              <li>Formulaire de réservation</li>
-              <li>Localisation Google Maps</li>
-              <li>Livré en 72h, retouches incluses</li>
-            </ul>
-            <a href="#contact" class="btn btn--gold price-card__cta">Choisir cette offre</a>
-          </article>
-
-          <article class="price-card price-card--plan">
-            <header class="price-card__head">
-              <h3 class="price-card__name">Sérénité</h3>
-              <p class="price-card__desc">On s'occupe de tout, chaque mois</p>
-            </header>
-            <p class="price-card__price"><span class="price-card__from">maintenance &middot; sans engagement</span><span class="price-card__amount">79€<span class="price-card__per">/mois</span></span></p>
-            <ul class="price-card__features">
-              <li>Hébergement inclus</li>
-              <li>Nom de domaine inclus</li>
-              <li>Mises à jour de votre contenu</li>
-              <li>Support &amp; assistance réactive</li>
-            </ul>
-            <a href="#contact" class="btn btn--violet price-card__cta">Ajouter la maintenance</a>
-          </article>
-        </div>
-        <p class="services__foot reveal">Création livrée en 72h. Maintenance optionnelle, sans engagement et résiliable à tout moment. Devis gratuit sous 24h.</p>
+        <p class="statement__text reveal-words">
+          Vos clients vous cherchent en ligne avant de pousser votre porte. Sans site, ou avec un site daté, <em>ils choisissent quelqu'un d'autre.</em> On change ça en 72h.
+        </p>
       </div>
     </section>
 
-    <!-- ============ PORTFOLIO ============ -->
-    <section class="section portfolio" id="portfolio">
+    <!-- ============ AVANT / APRÈS ============ -->
+    <section class="section compare" id="avant-apres">
       <div class="container">
         <div class="section__head reveal">
-          <span class="pill pill--violet">Réalisations</span>
-          <h2 class="section__title">Un aperçu de ce que<br /><em>nous créons</em></h2>
-          <p class="section__lead">Un exemple concret de ce que nous savons faire.</p>
+          <p class="eyebrow"><span class="eyebrow__dot"></span> Avant / Après</p>
+          <h2 class="section__title">Faites glisser.<br /><em>Voyez la différence.</em></h2>
+          <p class="section__lead">À gauche, l'avant. À droite, ce que Lunmina livre <mark class="hl">en 72h</mark>.</p>
         </div>
 
-        <div class="folio reveal">
-          <article class="folio-card folio-card--live">
-            <a class="folio-card__shot folio-card__shot--bistro" href="https://lebistrotahiti.netlify.app/" target="_blank" rel="noopener" aria-label="Voir le site Le Bistro Tahiti (nouvel onglet)">
-              <div class="browser">
-                <span class="browser__dots"><i></i><i></i><i></i></span>
-                <span class="browser__url">lebistrotahiti.netlify.app</span>
+        <div class="ba-tabs reveal" role="tablist" aria-label="Choisir une comparaison">
+          <button type="button" class="ba-tab is-active" role="tab" id="tab-lorenzo" aria-selected="true" aria-controls="panel-lorenzo">Exemple · Trattoria</button>
+          <button type="button" class="ba-tab" role="tab" id="tab-ori" aria-selected="false" aria-controls="panel-ori" tabindex="-1">O-Ri · Brumath</button>
+        </div>
+
+        <div class="ba-panels reveal">
+        <div class="ba-panel" id="panel-lorenzo" role="tabpanel" aria-labelledby="tab-lorenzo">
+        <div class="ba" data-ba style="--pos: 50%">
+          <!-- APRÈS (dessous) -->
+          <div class="ba__pane ba__pane--after" aria-hidden="true">
+            <div class="mock-browser mock-browser--dark">
+              <span class="mock-browser__dots"><i></i><i></i><i></i></span>
+              <span class="mock-browser__url">maison-lorenzo.fr</span>
+            </div>
+            <div class="after">
+              <div class="after__nav">
+                <span class="after__logo">Maison <em>Lorenzo</em></span>
+                <span class="after__links"><i>La carte</i><i>L'histoire</i><i>Galerie</i></span>
+                <span class="after__btn">Réserver</span>
               </div>
-              <div class="folio-live" data-embed>
-                <iframe src="https://lebistrotahiti.netlify.app/" title="Aperçu du site Le Bistro Tahiti" loading="lazy" scrolling="no" tabindex="-1" aria-hidden="true"></iframe>
-                <span class="folio-live__veil" aria-hidden="true"></span>
-                <span class="folio-live__hint">Voir le site live ↗</span>
+              <div class="after__hero">
+                <div class="after__copy">
+                  <span class="after__tag">Trattoria · Depuis 1998</span>
+                  <span class="after__title">La vraie cuisine <em>italienne</em>, à deux pas de chez vous.</span>
+                  <span class="after__cta"><b>Réserver une table</b><s>Voir la carte</s></span>
+                  <span class="after__rating">★★★★★ <small>4,8 sur Google</small></span>
+                </div>
+                <div class="after__visual">
+                  <span class="after__plate"></span>
+                  <span class="after__card">Plat du jour<b>Risotto aux cèpes</b></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- AVANT (dessus, découpé par translation : aucune repeinture au glissement) -->
+          <div class="ba__pane ba__pane--before" aria-hidden="true">
+            <div class="ba__inner">
+            <div class="mock-browser">
+              <span class="mock-browser__dots"><i></i><i></i><i></i></span>
+              <span class="mock-browser__url">maisonlorenzo.site-gratuit.fr/accueil.html</span>
+            </div>
+            <div class="before">
+              <div class="before__banner">MAISON LORENZO</div>
+              <div class="before__menu"><u>Accueil</u> | <u>Menu</u> | <u>Photos</u> | <u>Contact</u> | <u>Livre d'or</u></div>
+              <div class="before__body">
+                <div class="before__side">
+                  <b>Horaires :</b><br />Mardi au dimanche<br />12h-14h<br />19h-22h<br /><br />
+                  <span class="before__counter">Visiteurs : 004213</span>
+                </div>
+                <div class="before__main">
+                  <span class="before__welcome">Bienvenue sur notre site !!!</span>
+                  <span class="before__text">Le restaurant Maison Lorenzo vous accueille dans un cadre agréable. Nous proposons des pizzas, des pâtes et bien plus encore. N'hésitez pas à nous appeler pour réserver. Site en construction, revenez bientôt pour plus d'informations...</span>
+                  <span class="before__img">image.jpg</span>
+                  <span class="before__foot">Dernière mise à jour : 12/03/2014</span>
+                </div>
+              </div>
+            </div>
+            </div>
+          </div>
+
+          <span class="ba__label ba__label--before">Avant</span>
+          <span class="ba__label ba__label--after">Après Lunmina</span>
+
+          <div class="ba__track" aria-hidden="true"><div class="ba__handle"><span>‹ ›</span></div></div>
+          <input class="ba__range" type="range" min="0" max="100" value="50" aria-label="Comparer l'exemple avant et après Lunmina" />
+        </div>
+        <p class="compare__note">Exemple illustratif. Chaque site Lunmina est créé sur-mesure pour votre activité.</p>
+        </div>
+
+        <div class="ba-panel" id="panel-ori" role="tabpanel" aria-labelledby="tab-ori" hidden>
+        <div class="ba ba--shots" data-ba style="--pos: 50%">
+          <!-- APRÈS : la maquette Lunmina -->
+          <div class="ba__pane ba__pane--after">
+            <div class="mock-browser mock-browser--dark">
+              <span class="mock-browser__dots"><i></i><i></i><i></i></span>
+              <span class="mock-browser__url">o-ri.vercel.app</span>
+            </div>
+            <picture class="ba__shot">
+              <source media="(max-width: 860px)" srcset="assets/compare/o-ri-apres-mobile.webp" width="780" height="976" />
+              <img src="assets/compare/o-ri-apres.webp" width="1280" height="800" loading="lazy" decoding="async" alt="Maquette de refonte O-Ri par Lunmina : grand titre Poké bowl et burger sur fond vert, photos des plats et bouton commander." />
+            </picture>
+          </div>
+
+          <!-- AVANT : le site actuel -->
+          <div class="ba__pane ba__pane--before">
+            <div class="ba__inner">
+            <div class="mock-browser">
+              <span class="mock-browser__dots"><i></i><i></i><i></i></span>
+              <span class="mock-browser__url">o-ri.fr</span>
+            </div>
+            <picture class="ba__shot">
+              <source media="(max-width: 860px)" srcset="assets/compare/o-ri-avant-mobile.webp" width="780" height="976" />
+              <img src="assets/compare/o-ri-avant.webp" width="1280" height="800" loading="lazy" decoding="async" alt="Site actuel d'O-Ri : modèle WordPress avec une photo de plat en fond et deux boutons." />
+            </picture>
+            </div>
+          </div>
+
+          <span class="ba__label ba__label--before">Site actuel</span>
+          <span class="ba__label ba__label--after">Proposition Lunmina</span>
+
+          <div class="ba__track" aria-hidden="true"><div class="ba__handle"><span>‹ ›</span></div></div>
+          <input class="ba__range" type="range" min="0" max="100" value="50" aria-label="Comparer le site actuel d'O-Ri et la proposition Lunmina" />
+        </div>
+        <p class="compare__note">Site actuel d'O-Ri (o-ri.fr) et maquette de refonte proposée par Lunmina, non commandée par le restaurant. <a href="https://o-ri.vercel.app/" target="_blank" rel="noopener">Voir la maquette en ligne ↗</a></p>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RÉALISATIONS ============ -->
+    <section class="section work" id="realisations">
+      <div class="container">
+        <div class="section__head section__head--left reveal">
+          <p class="eyebrow"><span class="eyebrow__dot"></span> Réalisations</p>
+          <h2 class="section__title">Des sites en ligne,<br /><em>pas des promesses.</em></h2>
+          <p class="section__lead">Des maquettes complètes, en ligne. Cliquez sur une carte pour la parcourir.</p>
+        </div>
+
+        <div class="work__grid">
+          <article class="project reveal tilt card-glow" data-fx>
+            <a class="project__shot" href="https://tama-motors.vercel.app/" target="_blank" rel="noopener" aria-label="Voir la maquette Tama Motors (nouvel onglet)">
+              <div class="mock-browser mock-browser--dark">
+                <span class="mock-browser__dots"><i></i><i></i><i></i></span>
+                <span class="mock-browser__url">tama-motors.vercel.app</span>
+              </div>
+              <div class="live">
+                <img src="assets/work/tama-motors.webp" width="1280" height="800" loading="lazy" decoding="async" alt="Page d'accueil de la maquette Tama Motors : grand titre « Votre voiture mérite le mana » sur fond sombre." />
+                <span class="live__veil"></span>
+                <span class="live__hint">Voir la maquette ↗</span>
               </div>
             </a>
-            <div class="folio-card__body">
-              <span class="folio-card__tag folio-card__tag--live"><span class="dot" aria-hidden="true"></span>Exemple fictif · Restaurant</span>
-              <h3 class="folio-card__title">Le Bistro Tahiti</h3>
-              <p class="folio-card__text">Site de démonstration <strong>fictif</strong> pour un restaurant bistronomique : présentation du chef, carte, galerie, avis clients et réservation en ligne. Un exemple concret de notre savoir-faire.</p>
-              <a class="folio-card__link" href="https://lebistrotahiti.netlify.app/" target="_blank" rel="noopener">Voir l'exemple en ligne <span aria-hidden="true">↗</span></a>
+            <div class="project__body">
+              <div class="project__meta">
+                <span class="tag">Maquette · Car wash</span>
+                <span class="project__place">Papeete, Tahiti</span>
+              </div>
+              <h3 class="project__title">Tama Motors</h3>
+              <p class="project__text">Car wash et location de véhicules : présentation de la flotte, des formules de lavage et prise de contact directe.</p>
+            </div>
+          </article>
+
+          <article class="project reveal tilt card-glow" data-fx>
+            <a class="project__shot" href="https://lebistrotahiti.netlify.app/" target="_blank" rel="noopener" aria-label="Voir la démo Le Bistro Tahiti (nouvel onglet)">
+              <div class="mock-browser mock-browser--dark">
+                <span class="mock-browser__dots"><i></i><i></i><i></i></span>
+                <span class="mock-browser__url">lebistrotahiti.netlify.app</span>
+              </div>
+              <div class="live">
+                <img src="assets/work/bistro-tahiti.webp" width="1280" height="800" loading="lazy" decoding="async" alt="Page d'accueil de la démo Le Bistro Tahiti : titre en serif doré sur fond noir." />
+                <span class="live__veil"></span>
+                <span class="live__hint">Voir la démo ↗</span>
+              </div>
+            </a>
+            <div class="project__body">
+              <div class="project__meta">
+                <span class="tag">Démo · Restaurant</span>
+                <span class="project__place">Exemple fictif</span>
+              </div>
+              <h3 class="project__title">Le Bistro Tahiti</h3>
+              <p class="project__text">Site de démonstration pour un restaurant bistronomique : chef, carte, galerie, avis et réservation en ligne. Le niveau de finition que nous livrons.</p>
+            </div>
+          </article>
+
+          <article class="project reveal tilt card-glow" data-fx>
+            <a class="project__shot" href="https://o-ri.vercel.app/" target="_blank" rel="noopener" aria-label="Voir la maquette O-Ri (nouvel onglet)">
+              <div class="mock-browser mock-browser--dark">
+                <span class="mock-browser__dots"><i></i><i></i><i></i></span>
+                <span class="mock-browser__url">o-ri.vercel.app</span>
+              </div>
+              <div class="live">
+                <img src="assets/work/o-ri.webp" width="1280" height="800" loading="lazy" decoding="async" alt="Page d'accueil de la maquette O-Ri : titre « Poké bowl et burger » sur fond vert avec une photo de bowl." />
+                <span class="live__veil"></span>
+                <span class="live__hint">Voir la maquette ↗</span>
+              </div>
+            </a>
+            <div class="project__body">
+              <div class="project__meta">
+                <span class="tag">Maquette · Restaurant</span>
+                <span class="project__place">Brumath, Alsace</span>
+              </div>
+              <h3 class="project__title">O-Ri</h3>
+              <p class="project__text">Proposition de refonte pour un restaurant poké bowl et burger : la vraie carte avec les vrais prix, dans un style street food pensé d'abord pour le mobile.</p>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ============ POURQUOI LUNMINA / AVANTAGES ============ -->
-    <section class="section advantages" id="avantages">
+    <!-- ============ POURQUOI (BENTO) ============ -->
+    <section class="section why" id="pourquoi">
       <div class="container">
         <div class="section__head reveal">
-          <span class="pill">Pourquoi Lunmina</span>
-          <h2 class="section__title">Le soin d'une agence,<br /><em>la vitesse en plus</em></h2>
+          <p class="eyebrow"><span class="eyebrow__dot"></span> Pourquoi Lunmina</p>
+          <h2 class="section__title">Le soin d'une agence,<br /><em>la vitesse en plus.</em></h2>
         </div>
 
-        <div class="adv-grid reveal">
-          <article class="adv-card">
-            <span class="adv-card__num">01</span>
-            <h3 class="adv-card__title">Livré en 72h</h3>
-            <p class="adv-card__text">Votre site en ligne en trois jours ouvrés. Une méthode rodée accélère la production, sans jamais rogner sur la qualité.</p>
+        <div class="bento">
+          <article class="bento__card bento__card--big reveal card-glow" data-fx>
+            <span class="bento__kicker">Vitesse</span>
+            <div class="bento__clock" aria-hidden="true">
+              <svg viewBox="0 0 120 120"><circle class="ring-bg" cx="60" cy="60" r="52" /><circle class="ring" cx="60" cy="60" r="52" /></svg>
+              <strong><span class="count" data-count>72</span>h</strong>
+            </div>
+            <h3 class="bento__title">Une première version en 3 jours ouvrés.</h3>
+            <p class="bento__text">Une méthode rodée et des outils modernes accélèrent la production, sans jamais rogner sur la qualité.</p>
           </article>
-          <article class="adv-card">
-            <span class="adv-card__num">02</span>
-            <h3 class="adv-card__title">Prix transparent</h3>
-            <p class="adv-card__text">Un tarif annoncé, validé avant de commencer. Aucun coût caché, aucune mauvaise surprise à la facture.</p>
+
+          <article class="bento__card reveal card-glow" data-fx>
+            <span class="bento__kicker">Prix clair</span>
+            <h3 class="bento__title">Un tarif annoncé, validé avant de commencer.</h3>
+            <p class="bento__text"><mark class="hl">Aucun coût caché</mark>, aucune mauvaise surprise sur la facture.</p>
           </article>
-          <article class="adv-card">
-            <span class="adv-card__num">03</span>
-            <h3 class="adv-card__title">Accompagnement inclus</h3>
-            <p class="adv-card__text">Un interlocuteur unique, des conseils et une prise en main expliquée pas à pas. Vous n'êtes jamais seul.</p>
+
+          <article class="bento__card reveal card-glow" data-fx>
+            <span class="bento__kicker">Mobile d'abord</span>
+            <div class="bento__phone" aria-hidden="true"><span></span><span></span><span></span></div>
+            <h3 class="bento__title">Parfait sur téléphone.</h3>
+            <p class="bento__text">Là où vos clients vous cherchent vraiment.</p>
           </article>
-          <article class="adv-card">
-            <span class="adv-card__num">04</span>
-            <h3 class="adv-card__title">Satisfaction garantie</h3>
-            <p class="adv-card__text">On ajuste jusqu'à ce que ça vous ressemble vraiment. Votre image mérite que rien ne soit laissé au hasard.</p>
+
+          <article class="bento__card bento__card--wide reveal card-glow" data-fx>
+            <span class="bento__kicker">Visibilité</span>
+            <h3 class="bento__title">Pensé pour Google dès le départ.</h3>
+            <p class="bento__text">Structure propre, textes travaillés, <mark class="hl">référencement local</mark> soigné.</p>
+          </article>
+
+          <article class="bento__card bento__card--full reveal card-glow" data-fx>
+            <span class="bento__kicker">Accompagnement</span>
+            <h3 class="bento__title">Un seul interlocuteur, du premier appel à la mise en ligne. Et après.</h3>
+            <p class="bento__text">On ajuste jusqu'à ce que le site vous ressemble vraiment, puis on reste là pour le faire vivre.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ============ MÉTHODE / COMMENT ÇA MARCHE ============ -->
-    <section class="section process" id="methode">
-      <div class="process__glow" aria-hidden="true"></div>
+    <!-- ============ OFFRES ============ -->
+    <section class="section pricing" id="offres">
+      <div class="pricing__glow" aria-hidden="true"></div>
       <div class="container">
         <div class="section__head reveal">
-          <span class="pill">La méthode Lunmina</span>
-          <h2 class="section__title section__title--light">Votre site en ligne,<br /><em>en 4 étapes</em></h2>
-          <p class="section__lead section__lead--light">Simple, rapide et sans jargon. Vous nous parlez de votre activité, on s'occupe du reste.</p>
+          <p class="eyebrow"><span class="eyebrow__dot"></span> Offres</p>
+          <h2 class="section__title">Des formules claires,<br /><em>des prix transparents.</em></h2>
+          <p class="section__lead">Vous choisissez, on s'occupe de tout. <mark class="hl">Devis fixe sous 24h</mark>.</p>
         </div>
 
-        <ol class="steps reveal">
+        <div class="plans">
+          <article class="plan reveal card-glow" data-fx>
+            <h3 class="plan__name">Essentiel</h3>
+            <p class="plan__desc">Pour exister en ligne, simplement.</p>
+            <p class="plan__price"><small>dès</small><strong><span class="count" data-count>349</span>€</strong></p>
+            <ul class="plan__list">
+              <li>Site une page, élégant et complet</li>
+              <li>Présentation de vos offres ou menu</li>
+              <li>Boutons appel, contact et itinéraire</li>
+              <li>Localisation Google Maps</li>
+              <li>Première version en 72h</li>
+            </ul>
+            <a href="#contact" class="btn btn--outline btn--block" data-plan="essentiel"><span>Choisir Essentiel</span></a>
+          </article>
+
+          <article class="plan plan--featured reveal card-glow" data-fx>
+            <span class="plan__badge">Le plus choisi</span>
+            <h3 class="plan__name">Pro</h3>
+            <p class="plan__desc">Pour tout présenter en grand.</p>
+            <p class="plan__price"><small>dès</small><strong><span class="count" data-count>499</span>€</strong></p>
+            <ul class="plan__list">
+              <li>Site de 3 à 5 pages</li>
+              <li>Galerie photos</li>
+              <li>Formulaire de réservation ou de devis</li>
+              <li>Localisation Google Maps</li>
+              <li>72h, retouches incluses</li>
+            </ul>
+            <a href="#contact" class="btn btn--gold btn--block magnetic" data-plan="pro"><span>Choisir Pro</span></a>
+          </article>
+
+          <article class="plan reveal card-glow" data-fx>
+            <h3 class="plan__name">Sérénité</h3>
+            <p class="plan__desc">On s'occupe de tout, chaque mois.</p>
+            <p class="plan__price"><strong><span class="count" data-count>79</span>€</strong><small>/mois</small></p>
+            <ul class="plan__list">
+              <li>Hébergement inclus</li>
+              <li>Nom de domaine inclus</li>
+              <li>Mises à jour de votre contenu</li>
+              <li>Support réactif</li>
+              <li>Sans engagement</li>
+            </ul>
+            <a href="#contact" class="btn btn--outline btn--block" data-plan="serenite"><span>Ajouter Sérénité</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MÉTHODE ============ -->
+    <section class="section process" id="methode">
+      <div class="container process__wrap">
+        <div class="process__intro reveal">
+          <p class="eyebrow"><span class="eyebrow__dot"></span> Méthode</p>
+          <h2 class="section__title">En ligne<br /><em>en 4 étapes.</em></h2>
+          <p class="section__lead">Simple, rapide et <mark class="hl">sans jargon</mark>. Vous nous parlez de votre activité, on s'occupe du reste.</p>
+          <a href="#contact" class="btn btn--gold btn--lg magnetic"><span>Démarrer mon projet</span><i class="btn__arrow" aria-hidden="true">→</i></a>
+        </div>
+
+        <div class="steps-wrap">
+        <span class="steps__line" aria-hidden="true"><span class="steps__fill" id="stepsFill"></span></span>
+        <ol class="steps" id="steps">
           <li class="step">
             <span class="step__num">01</span>
-            <h3 class="step__title">On échange</h3>
-            <p class="step__text">Un premier contact gratuit pour cerner votre activité, vos envies et vos besoins.</p>
+            <div><h3 class="step__title">On échange</h3><p class="step__text">Un premier appel gratuit pour cerner votre activité, vos envies et vos besoins.</p></div>
           </li>
           <li class="step">
             <span class="step__num">02</span>
-            <h3 class="step__title">On crée</h3>
-            <p class="step__text">Vous recevez une première version de votre site sous 72h, soignée et prête à découvrir.</p>
+            <div><h3 class="step__title">On crée</h3><p class="step__text">Vous recevez une première version de votre site sous 72h, prête à découvrir.</p></div>
           </li>
           <li class="step">
             <span class="step__num">03</span>
-            <h3 class="step__title">On ajuste</h3>
-            <p class="step__text">On affine ensemble les textes, les visuels et les détails jusqu'à ce que ça vous ressemble.</p>
+            <div><h3 class="step__title">On ajuste</h3><p class="step__text">On affine ensemble textes, photos et détails jusqu'à ce que ce soit parfait.</p></div>
           </li>
           <li class="step">
             <span class="step__num">04</span>
-            <h3 class="step__title">En ligne</h3>
-            <p class="step__text">On publie votre site, on configure le domaine et on vous explique comment le gérer.</p>
+            <div><h3 class="step__title">En ligne</h3><p class="step__text">On publie, on configure votre domaine et on vous explique tout.</p></div>
           </li>
         </ol>
-
-        <div class="process__cta reveal">
-          <a href="#contact" class="btn btn--gold btn--lg">Démarrer mon projet</a>
         </div>
       </div>
     </section>
@@ -292,111 +458,82 @@
     <section class="section faq" id="faq">
       <div class="container container--narrow">
         <div class="section__head reveal">
-          <span class="pill pill--violet">Questions fréquentes</span>
-          <h2 class="section__title">Tout ce que vous<br /><em>vous demandez</em></h2>
+          <p class="eyebrow"><span class="eyebrow__dot"></span> FAQ</p>
+          <h2 class="section__title">Vos questions,<br /><em>nos réponses.</em></h2>
         </div>
 
-        <div class="accordion reveal" id="accordion">
-          <div class="acc-item">
-            <button class="acc-item__q" aria-expanded="false">
-              <span>Comment livrez-vous un site en seulement 72h ?</span>
-              <span class="acc-item__icon" aria-hidden="true"></span>
-            </button>
-            <div class="acc-item__a"><p>Une méthode rodée, des modèles éprouvés et notre savoir-faire de designers. Vous nous transmettez vos informations, et nous livrons une première version sous 72h ouvrées, prête à être ajustée.</p></div>
-          </div>
-          <div class="acc-item">
-            <button class="acc-item__q" aria-expanded="false">
-              <span>Que dois-je préparer de mon côté ?</span>
-              <span class="acc-item__icon" aria-hidden="true"></span>
-            </button>
-            <div class="acc-item__a"><p>L'essentiel : votre logo si vous en avez un, quelques photos, et une idée de vos services. Si vous manquez de contenu, nous le rédigeons pour vous et nous vous proposons des visuels adaptés.</p></div>
-          </div>
-          <div class="acc-item">
-            <button class="acc-item__q" aria-expanded="false">
-              <span>Les prix affichés sont-ils définitifs ?</span>
-              <span class="acc-item__icon" aria-hidden="true"></span>
-            </button>
-            <div class="acc-item__a"><p>Ce sont des tarifs de départ. Après un court échange, nous vous envoyons un devis fixe et transparent sous 24h. Le prix validé ne bouge plus : pas de surprise en cours de route.</p></div>
-          </div>
-          <div class="acc-item">
-            <button class="acc-item__q" aria-expanded="false">
-              <span>Comment fonctionnent les mises à jour du site ?</span>
-              <span class="acc-item__icon" aria-hidden="true"></span>
-            </button>
-            <div class="acc-item__a"><p>Toutes les modifications sont gérées par Lunmina, rapidement et sans prise de tête. Une retouche de texte, une nouvelle photo, un changement de menu : on s'en occupe sous 48h. Une formule de maintenance mensuelle est disponible pour les clients qui ont des besoins réguliers.</p></div>
-          </div>
-          <div class="acc-item">
-            <button class="acc-item__q" aria-expanded="false">
-              <span>Et l'hébergement et le nom de domaine ?</span>
-              <span class="acc-item__icon" aria-hidden="true"></span>
-            </button>
-            <div class="acc-item__a"><p>Nous vous accompagnons pour choisir et configurer votre nom de domaine et votre hébergement. Le coût (souvent quelques euros par mois) reste à votre charge et vous appartient entièrement.</p></div>
-          </div>
+        <div class="accordion reveal">
+          <details class="acc card-glow">
+            <summary>Comment livrez-vous un site en seulement 72h ?<span class="acc__icon" aria-hidden="true"></span></summary>
+            <div class="acc__body"><p>Une méthode rodée, des outils modernes et un vrai savoir-faire de design. Vous nous transmettez vos informations, et nous livrons une première version sous 72h ouvrées, prête à être ajustée.</p></div>
+          </details>
+          <details class="acc card-glow">
+            <summary>Que dois-je préparer de mon côté ?<span class="acc__icon" aria-hidden="true"></span></summary>
+            <div class="acc__body"><p>L'essentiel : votre logo si vous en avez un, quelques photos et une idée de vos services. Si vous manquez de contenu, nous rédigeons les textes et proposons des visuels adaptés.</p></div>
+          </details>
+          <details class="acc card-glow">
+            <summary>Les prix affichés sont-ils définitifs ?<span class="acc__icon" aria-hidden="true"></span></summary>
+            <div class="acc__body"><p>Ce sont des tarifs de départ. Après un court échange, nous vous envoyons un devis fixe sous 24h. Une fois validé, le prix ne bouge plus.</p></div>
+          </details>
+          <details class="acc card-glow">
+            <summary>Comment se passent les mises à jour du site ?<span class="acc__icon" aria-hidden="true"></span></summary>
+            <div class="acc__body"><p>Avec la formule Sérénité, on s'occupe de tout : un texte à changer, une photo, un nouveau menu, c'est fait sous 48h. Sans abonnement, les modifications ponctuelles sont faites sur devis.</p></div>
+          </details>
+          <details class="acc card-glow">
+            <summary>Et l'hébergement et le nom de domaine ?<span class="acc__icon" aria-hidden="true"></span></summary>
+            <div class="acc__body"><p>Ils sont inclus dans la formule Sérénité. Sans maintenance, nous vous aidons à choisir et configurer les vôtres : le coût, souvent quelques euros par mois, reste à votre charge et tout vous appartient.</p></div>
+          </details>
         </div>
       </div>
     </section>
 
     <!-- ============ CONTACT ============ -->
     <section class="section contact" id="contact">
-      <div class="contact__glow" aria-hidden="true"></div>
+      <div class="contact__moon" aria-hidden="true"></div>
       <div class="container">
         <div class="contact__wrap">
           <div class="contact__intro reveal">
-            <span class="pill">Parlons de votre projet</span>
-            <h2 class="section__title section__title--light">Demandez votre<br /><em>devis gratuit</em></h2>
-            <p class="section__lead section__lead--light">Réponse sous 24h, sans engagement. Dites-nous où vous en êtes, on s'occupe du reste.</p>
+            <p class="eyebrow"><span class="eyebrow__dot"></span> Parlons de votre projet</p>
+            <h2 class="section__title">Prêt à passer<br /><em>en pleine lumière ?</em></h2>
+            <p class="section__lead"><mark class="hl">Réponse sous 24h</mark>, sans engagement. Dites-nous où vous en êtes, on s'occupe du reste.</p>
             <ul class="contact__points">
               <li>Devis personnalisé gratuit</li>
               <li>Premier échange offert</li>
               <li>Aucune obligation</li>
             </ul>
-            <a class="contact__email" href="mailto:contact@lunmina.com">contact@lunmina.com</a>
+            <a class="contact__email" href="mailto:contact@lunmina.com">contact@lunmina.com <span aria-hidden="true">↗</span></a>
           </div>
 
-          <form class="contact__form reveal" id="contactForm" action="https://formspree.io/f/mlgkdvow" method="POST" novalidate>
-            <div class="field">
-              <label for="name">Nom complet</label>
-              <input type="text" id="name" name="name" autocomplete="name" placeholder="Jean Dupont" />
-              <span class="field__error" data-error-for="name"></span>
+          <form class="form reveal" id="contactForm" action="https://formspree.io/f/mlgkdvow" method="POST" novalidate>
+            <div class="form__row">
+              <div class="field">
+                <label for="name">Nom complet</label>
+                <input type="text" id="name" name="name" autocomplete="name" placeholder="Jean Dupont" />
+                <span class="field__error" data-error-for="name"></span>
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" autocomplete="email" placeholder="jean@exemple.fr" />
+                <span class="field__error" data-error-for="email"></span>
+              </div>
             </div>
             <div class="field">
-              <label for="email">Adresse email</label>
-              <input type="email" id="email" name="email" autocomplete="email" placeholder="jean@exemple.fr" />
-              <span class="field__error" data-error-for="email"></span>
-            </div>
-            <div class="field">
-              <span class="field__label">Formule(s) souhaitée(s) <span class="field__hint">— plusieurs choix possibles</span></span>
-              <div class="checks" role="group" aria-label="Formule(s) souhaitée(s)">
-                <label class="check">
-                  <input type="checkbox" name="project" value="essentiel" />
-                  <span class="check__box" aria-hidden="true"></span>
-                  <span class="check__label">Essentiel <small>dès 349€</small></span>
-                </label>
-                <label class="check">
-                  <input type="checkbox" name="project" value="pro" />
-                  <span class="check__box" aria-hidden="true"></span>
-                  <span class="check__label">Pro <small>dès 499€</small></span>
-                </label>
-                <label class="check">
-                  <input type="checkbox" name="project" value="serenite" />
-                  <span class="check__box" aria-hidden="true"></span>
-                  <span class="check__label">Sérénité <small>79€/mois</small></span>
-                </label>
-                <label class="check">
-                  <input type="checkbox" name="project" value="autre" />
-                  <span class="check__box" aria-hidden="true"></span>
-                  <span class="check__label">Autre <small>je ne sais pas encore</small></span>
-                </label>
+              <span class="field__label">Formule(s) souhaitée(s)</span>
+              <div class="chips" role="group" aria-label="Formule(s) souhaitée(s)">
+                <label class="chip"><input type="checkbox" name="project" value="essentiel" /><span>Essentiel · dès 349€</span></label>
+                <label class="chip"><input type="checkbox" name="project" value="pro" /><span>Pro · dès 499€</span></label>
+                <label class="chip"><input type="checkbox" name="project" value="serenite" /><span>Sérénité · 79€/mois</span></label>
+                <label class="chip"><input type="checkbox" name="project" value="autre" /><span>Je ne sais pas encore</span></label>
               </div>
               <span class="field__error" data-error-for="project"></span>
             </div>
             <div class="field">
-              <label for="message">Votre message</label>
-              <textarea id="message" name="message" rows="4" placeholder="Parlez-nous de votre activité et de vos besoins…"></textarea>
+              <label for="message">Votre projet</label>
+              <textarea id="message" name="message" rows="4" placeholder="Votre activité, votre ville, ce que vous attendez de votre site…"></textarea>
               <span class="field__error" data-error-for="message"></span>
             </div>
-            <button type="submit" class="btn btn--gold btn--block btn--lg">Envoyer ma demande</button>
-            <p class="contact__success" id="formSuccess" hidden>Merci ! Votre demande a bien été envoyée. Nous revenons vers vous sous 24h. ✦</p>
+            <button type="submit" class="btn btn--gold btn--block btn--lg"><span>Envoyer ma demande</span><i class="btn__arrow" aria-hidden="true">→</i></button>
+            <p class="form__success" id="formSuccess" hidden>Merci ! Votre demande est bien partie. On revient vers vous sous 24h.</p>
           </form>
         </div>
       </div>
@@ -405,40 +542,109 @@
 
   <!-- ============ FOOTER ============ -->
   <footer class="footer">
-    <div class="container footer__inner">
-      <div class="footer__brand">
-        <a href="#hero" class="logo logo--footer">
-          <span class="logo__mark" aria-hidden="true"></span>
-          <span class="logo__text">Lunmina</span>
-        </a>
-        <p class="footer__tag">Votre présence en ligne, sublimée.</p>
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#top" class="logo">
+            <span class="logo__moon" aria-hidden="true"></span>
+            <span class="logo__text">Lunmina</span>
+          </a>
+          <p>Votre site, en pleine lumière.</p>
+        </div>
+        <nav class="footer__col" aria-label="Liens du site">
+          <h4>Navigation</h4>
+          <a href="#realisations">Réalisations</a>
+          <a href="#offres">Offres</a>
+          <a href="#methode">Méthode</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <div class="footer__col">
+          <h4>Contact</h4>
+          <a href="mailto:contact@lunmina.com">contact@lunmina.com</a>
+          <span>Lun au ven, 9h à 18h</span>
+          <span>France et Polynésie, à distance</span>
+        </div>
       </div>
-
-      <nav class="footer__col" aria-label="Liens du site">
-        <h4>Navigation</h4>
-        <a href="#services">Offres</a>
-        <a href="#portfolio">Réalisations</a>
-        <a href="#avantages">Pourquoi nous</a>
-        <a href="#faq">FAQ</a>
-      </nav>
-
-      <div class="footer__col">
-        <h4>Contact</h4>
-        <a href="mailto:contact@lunmina.com">contact@lunmina.com</a>
-        <span>Lun — Ven, 9h à 18h</span>
-        <span>France entière, à distance</span>
+      <p class="footer__word" aria-hidden="true">Lunmina</p>
+      <div class="footer__bottom">
+        <span id="copyright">© 2026 Lunmina. Tous droits réservés.</span>
+        <span class="footer__links">
+          <a href="#">Mentions légales</a>
+          <a href="#">Confidentialité</a>
+          <a href="#">CGV</a>
+        </span>
       </div>
-    </div>
-    <div class="container footer__bottom">
-      <span>© 2026 Lunmina. Tous droits réservés.</span>
-      <span class="footer__links">
-        <a href="#">Mentions légales</a>
-        <a href="#">Politique de confidentialité</a>
-        <a href="#">CGV</a>
-      </span>
     </div>
   </footer>
 
+  <!-- ============ BULLE « DEMANDE DE DEVIS » ============ -->
+  <div class="quote" id="quote">
+    <div class="quote__panel" id="quotePanel" role="dialog" aria-modal="true" aria-labelledby="quoteTitle" inert>
+      <div class="quote__head">
+        <div>
+          <p class="quote__kicker"><span class="eyebrow__dot"></span> Réponse sous 24h</p>
+          <h2 class="quote__title" id="quoteTitle">Demande de devis</h2>
+        </div>
+        <button type="button" class="quote__close" id="quoteClose" aria-label="Fermer la demande de devis">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></svg>
+        </button>
+      </div>
+
+      <form class="quote__form" id="quoteForm" action="https://formspree.io/f/mlgkdvow" method="POST" novalidate>
+        <input type="hidden" name="_subject" value="Demande de devis (bulle du site)" />
+        <input type="hidden" name="source" value="Bulle de devis" />
+        <input type="text" name="_gotcha" class="quote__trap" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <div class="field">
+          <label for="q-name">Nom</label>
+          <input type="text" id="q-name" name="name" autocomplete="name" placeholder="Jean Dupont" />
+          <span class="field__error"></span>
+        </div>
+        <div class="field">
+          <label for="q-email">Email</label>
+          <input type="email" id="q-email" name="email" autocomplete="email" placeholder="jean@exemple.fr" />
+          <span class="field__error"></span>
+        </div>
+        <div class="field">
+          <label for="q-project">Type de projet</label>
+          <div class="select">
+            <select id="q-project" name="project">
+              <option value="">Choisir…</option>
+              <option value="essentiel">Site une page (Essentiel · dès 349€)</option>
+              <option value="pro">Site 3 à 5 pages (Pro · dès 499€)</option>
+              <option value="serenite">Maintenance (Sérénité · 79€/mois)</option>
+              <option value="refonte">Refonte d'un site existant</option>
+              <option value="autre">Autre / je ne sais pas encore</option>
+            </select>
+          </div>
+          <span class="field__error"></span>
+        </div>
+        <div class="field">
+          <label for="q-message">Message</label>
+          <textarea id="q-message" name="message" rows="3" placeholder="Votre activité, votre ville, vos besoins…"></textarea>
+          <span class="field__error"></span>
+        </div>
+        <button type="submit" class="btn btn--gold btn--block"><span>Envoyer</span><i class="btn__arrow" aria-hidden="true">→</i></button>
+        <p class="quote__status" role="alert" aria-live="assertive"></p>
+      </form>
+
+      <div class="quote__done" id="quoteDone" hidden>
+        <span class="quote__check" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="28" height="28"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+        </span>
+        <p class="quote__done-title">Demande envoyée !</p>
+        <p class="quote__done-text">Merci, on revient vers vous sous 24h avec un devis clair.</p>
+        <button type="button" class="btn btn--outline" id="quoteAgain"><span>Fermer</span></button>
+      </div>
+    </div>
+
+    <button type="button" class="quote__bubble" id="quoteBubble" aria-expanded="false" aria-controls="quotePanel">
+      <svg class="quote__icon quote__icon--open" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.2 3.6a.5.5 0 0 1-.8-.4V16A2.5 2.5 0 0 1 4 13.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" /><path d="M8.5 8.5h7M8.5 11.5h4.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" /></svg>
+      <svg class="quote__icon quote__icon--close" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg>
+      <span class="quote__label">Devis gratuit</span>
+    </button>
+  </div>
+
   <script src="script.js"></script>
+  <script type="module" src="moon.js"></script>
 </body>
 </html>
